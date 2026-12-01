@@ -1,6 +1,6 @@
 ## Overview
 
-[ARCHIMEDES Data Submission Guide](technical-guide/ingestion_overview.pdf) provides an overview of the data submission process and required folder structure.  
+[ARCHIMEDES Data Submission Guide](technical-guide/Data_Ingestion_User_Perspective.pdf) provides an overview of the data submission process and required folder structure.  
 Below, you will find step-by-step ingestion instructions for each data type.
 
 ## Data Types
@@ -9,23 +9,29 @@ Below, you will find step-by-step ingestion instructions for each data type.
 
 This guide provides instructions for preparing and submitting BIDS-formatted imaging data.
 
-[BIDS Imaging Guide](technical-guide/BIDS_ingestion.pdf)
+[BIDS Imaging Guide](technical-guide/BIDS_Imaging.pdf)
+
+### BIDS Phenotype
+
+This guide provides instructions for preparing and submitting BIDS-formatted phenotype data.
+
+[BIDS Phenotype Guide](technical-guide/BIDS_Phenotype.pdf)
 
 ### DICOM Imaging
 
 This guide provides instructions for preparing and submitting DICOM imaging data.
 
-[DICOM Guide](technical-guide/DICOM_ingestion.pdf)
+[DICOM Guide](technical-guide/DICOM.pdf)
 
 ### PNG Images
 
 This guide provides instructions for preparing and submitting PNG images.
 
-[PNG Guide](technical-guide/PNG_Guide.pdf)
+[PNG Guide](technical-guide/PNG.pdf)
 
 ### REDCap / Clinical Data
 
 This guide provides instructions for preparing and submitting REDCap data.
 
-[REDCap Guide](technical-guide/REDCap_ingestion.pdf)
+[REDCap Guide](technical-guide/REDCap.pdf)
 
