@@ -49,9 +49,9 @@ There are two main steps to create a new project, submit a **Data Contribution F
 
 ➡️ You can then log in to access your project on the platform.
 
-➡️ Click on the status (_Full Approval_) and proceed to the next step.  
+➡️ Click on the status (_DCF Approved_) and proceed to the next step.  
 
-![PRFA](images/PRFA.png){ .center }  
+![PRDCFApproved](images/PRDCFapproved.png ){ .center }  
 
 ![Project creation](images/Projectcreation_dcfapproval.png){ width=700 .center }
 
