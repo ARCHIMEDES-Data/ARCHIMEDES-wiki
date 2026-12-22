@@ -21,7 +21,7 @@ La création d’un nouveau projet comporte deux étapes principales : soumettre
 
 ➡️ Cliquez sur _Next_.
 
-![img_4.png](img_4.png)
+![projectrequest](images/createnewproject.png)
 
 ➡️ Acceptez les conditions d’utilisation des contributeurs de données (Data Contributor Terms of Use), puis cliquez sur _Agree & Create New Project_.
 
@@ -31,7 +31,7 @@ La création d’un nouveau projet comporte deux étapes principales : soumettre
 
 ➡️ Le projet sera enregistré et une fenêtre de confirmation s’ouvrira, affichant un identifiant de demande (Request ID) unique ainsi qu’un lien permettant de remplir le Formulaire de Contribution de Données (DCF). Un courriel de confirmation contenant ces mêmes informations vous sera également envoyé.
 
-![img_8.png](img_8.png)
+![createprojectwindow.png](images/createprojectwindow.png)
 
 ➡️ Remplissez le [Formulaire de Contribution de Données (DCF)](https://forms.office.com/Pages/ResponsePage.aspx?id=tkGbhQ8TE02mkx_-xOfLWqZhQKT6f7FMsuYEY64tJaNUNUlDMkk5OFI5RFZPU1JEWDJVN1VSNldMNS4u).
 
@@ -41,7 +41,7 @@ La création d’un nouveau projet comporte deux étapes principales : soumettre
 
 ➡️ À partir du tableau de bord, vous pouvez suivre l’état de votre demande de projet dans la section _Project Requests_. Cliquez sur le statut pour afficher des informations supplémentaires.  
 
-![img_9.png](img_9.png){ .center }
+![PRstatus.png](images/projectrequeststatus.png){ .center }
 
 ➡️ Le statut d’approbation sera mis à jour dans les meilleurs délais.
 
@@ -49,7 +49,7 @@ La création d’un nouveau projet comporte deux étapes principales : soumettre
 
 ➡️ Une fois le DCF approuvé par le DACO, cliquez sur le statut (DCF Approved), puis passez à l’étape suivante.
 
-![img_10.png](img_10.png){ .center }  
+![PRDCFApproved](images/PRDCFapproved.png ){ .center }  
 
 ![Project creation](images/Projectcreation_dcfapproval.png){ width=700 .center }
 
@@ -59,76 +59,76 @@ Pour créer un nouveau projet, remplissez les sections ci-dessous avec les infor
 
 ### 🗂️ Project information
 
-Provide the required information about your study, including the study design, participant population, expected number of participants, participant groups, institutional and contact information, session details, and supporting documents (e.g., the study protocol).
+Fournissez les renseignements requis concernant votre étude, notamment le devis de l’étude, la population participante, le nombre de participants prévu, les groupes de participants, les renseignements sur l’établissement et les personnes-ressources, les détails des séances ainsi que les documents justificatifs (p. ex. le protocole de l’étude).
 
-![info1](images/info1.png)
+![PC_INFO](images/PC_info.png)
 
 ![img_24.png](img_24.png)
 
-💡**Tip**: a tooltip will appear when you hover over the icon <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/46da2fd9-a699-42a0-a08a-ba061542a64d" />
+💡**Astuce**: Passez votre curseur sur l’icône pour obtenir plus d’informations. <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/46da2fd9-a699-42a0-a08a-ba061542a64d" />
 
-💡**Tip**: Health data may contain direct identifiers (e.g., names, health card numbers, exact addresses), indirect identifiers (e.g., **date of birth**, postal code, rare diagnoses), or embedded identifiers (e.g., metadata in imaging files or text within images). These elements must be carefully reviewed and either removed or modified to protect privacy.  
+💡**Astuce**:  Les données de santé peuvent contenir des identifiants directs (p. ex. les noms, les numéros de carte d’assurance maladie, les adresses exactes), des identifiants indirects (p. ex. la **date de naissance**, le code postal, les diagnostics rares) ou des identifiants intégrés (p. ex. les métadonnées dans les fichiers d’imagerie ou le texte intégré aux images). Ces éléments doivent être soigneusement examinés et supprimés ou modifiés afin de protéger la confidentialité.
   
-➡️ According to [ARCHIMEDES Data Submission](https://docs.google.com/document/d/1gpxSvGPcu3ioSSPNFqOJJtC5vvxRFu2t/edit), **Date of Birth** (DOB) is required as it supports data validation, structuring, and analysis (e.g., age consistency and longitudinal tracking). While the full format **MM-DD-YYYY** is preferred, users may alternatively provide **MM-YYYY** or **YYYY** when full DOB is not available or cannot be shared. If the year is not available, users may provide **age** only. In these cases, the system applies a default setting that calculates a standardized DOB based on the available information (month/year or age) to ensure consistency within the database structure, while still treating DOB as an indirect identifier and maintaining privacy protections.
+➡️ Selon le document [ARCHIMEDES Data Submission](https://docs.google.com/document/d/1gpxSvGPcu3ioSSPNFqOJJtC5vvxRFu2t/edit), la**Date de naissance** (DOB) est requise, car elle contribue à la validation, à la structuration et à l’analyse des données (p. ex. la cohérence de l’âge et le suivi longitudinal). Le format complet MM-JJ-AAAA est privilégié. Toutefois, les utilisateurs peuvent également fournir MM-AAAA ou AAAA lorsque la date de naissance complète n’est pas disponible ou ne peut être communiquée. Si l’année n’est pas disponible, les utilisateurs peuvent fournir uniquement l’âge. Dans ces cas, le système applique un paramètre par défaut qui calcule une date de naissance standardisée à partir des renseignements disponibles (mois/année ou âge), afin d’assurer la cohérence de la structure de la base de données, tout en considérant la date de naissance comme un identifiant indirect et en maintenant les mesures de protection de la confidentialité.
 
-💡**Note**: A ❌ indicates missing required information
+💡**Note**: Une ❌ indique qu’un renseignement obligatoire est manquant.
 
 ![img_18.png](img_18.png)
 
-You can either go back and complete the missing information or continue through the remaining steps to the Status page, where you will be prompted to complete it.
+Vous pouvez soit retourner en arrière pour compléter les renseignements manquants, soit poursuivre les étapes restantes jusqu’à la page Status, où vous serez invité à fournir les renseignements manquants.
 
 ![steptofix](images/steptofix.png)
 
-![steptofix2](images/steptofix_2.png)
+![steptofix](images/pcfix.png)
 
-Once all required information has been provided, a ✅ will appear.
+Une fois tous les renseignements obligatoires fournis, un ✅ apparaîtra.  
 
 ![img_17.png](img_17.png)
 
-### 🔬 Data Types
+### 🔬 Types de données
 
-Most studies include multiple data type. Select all that apply from the drop down menu. 
+La plupart des études comprennent plusieurs types de données. Sélectionnez toutes les options applicables dans le menu déroulant.
 
 ![data types](data%20types.png)
 
-Once you have selected all data types included in your project, you will have to complete a separate form for each one.
-The example below shows the Imaging form, which is required when Imaging is selected as a data type.
+Une fois tous les types de données associés à votre projet sélectionnés, vous devrez remplir un formulaire distinct pour chacun d’eux.
+L’exemple ci-dessous présente le formulaire Imagerie, qui doit être rempli lorsque ce type de données est sélectionné.
 
 ![img_23.png](img_23.png)
 
-💡 The descriptions below provide examples of the types of data that may be collected, generated, or analyzed as part of your research.
+💡 Les descriptions ci-dessous présentent des exemples de types de données pouvant être recueillies, générées ou analysées dans le cadre de vos recherches.
 
-#### 🧠 Behavioural
+#### 🧠 Données comportementales
 
-  - Participant actions, habits, or self-reported experiences  
-  - Examples: surveys, questionnaires, cognitive tests, activity logs
+  - Actions, habitudes ou expériences autodéclarées des participants.
+  - Exemples: sondages, questionnaires, tests cognitifs et journaux d’activité.
 
-#### 🖼️ Imaging
+#### 🖼️ Imagerie
 
-  - Visual or radiological data capturing anatomy or function  
-  - Examples: MRI, CT scans, X-rays, ultrasound, PET scans  
+  - Données visuelles ou radiologiques permettant de documenter l’anatomie ou les fonctions de l’organisme.  
+  - Exemples: imagerie par résonance magnétique (IRM), tomodensitométrie (TDM), radiographies, échographies et tomographie par émission de positons (TEP).
 
-#### 🧪 Biospecimen
+#### 🧪 Échantillons biologiques
 
-  - Biological samples collected for analysis  
-  - Examples: blood, tissue, saliva, urine  
+  - Échantillons biologiques recueillis à des fins d’analyse.  
+  - Exemples: sang, tissus, salive et urine.
 
-#### 🧬 -Omics
+#### 🧬 Données omiques
 
-  - Molecular or genomic data derived from DNA or RNA  
-  - Examples: whole genome sequencing, genotyping, gene expression data  
+  - Données moléculaires ou génomiques dérivées de l’ADN ou de l’ARN.  
+  - Exemples: séquençage du génome entier, génotypage et données sur l’expression génique.
 
-#### ⌚🔄 Wearables and continuous monitoring
+#### ⌚🔄 Appareils portables et surveillance continue
 
-  - Data collected over time via devices or sensors  
-  - Examples: heart rate, sleep patterns, activity tracking from smartwatches or wearable sensors  
+  - Données recueillies au fil du temps au moyen d’appareils ou de capteurs.  
+  - Exemples: fréquence cardiaque, habitudes de sommeil et suivi de l’activité physique à l’aide de montres intelligentes ou de capteurs portables.
 
-#### 📏 Other Measurements
+#### 📏 Autres mesures
 
-  - Additional clinical or physiological data not included above  
-  - Examples: vital signs (blood pressure, temperature), lab results, height, weight    
+  - Autres données cliniques ou physiologiques qui ne sont pas comprises dans les catégories précédentes. 
+  - Exemples: signes vitaux (pression artérielle, température), résultats d’analyses de laboratoire, taille et poids.
 
-### ✅ Proceed to the next steps until Status is completed
+### ✅ Poursuivez jusqu’à ce que le statut soit indiqué comme terminé.
 
 ![img_19.png](img_19.png)
 
@@ -136,6 +136,6 @@ The example below shows the Imaging form, which is required when Imaging is sele
 
 ![img_21.png](img_21.png)
 
-⏳ Your project request is now under administrative review.
+⏳ Votre demande de projet est maintenant en cours d’examen administratif.
 
-If additional information is required, the ARCHIMEDES team will contact you. Once approved, you will receive an email outlining the next steps.
+Si des renseignements supplémentaires sont nécessaires, l’équipe ARCHIMEDES communiquera avec vous. Une fois votre demande approuvée, vous recevrez un courriel précisant les prochaines étapes.
