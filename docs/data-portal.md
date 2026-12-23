@@ -21,7 +21,7 @@ Your dashboard is the first thing you see whenever logging into ARCHIMEDES. What
 From the dashboard you can easily view:
 
 * 📁 **My Projects** – the project(s) you are affiliated with will be listed there.
-* 📚 **Data Requests and Project creation** – Access your submitted data requests or start a new project.
+* 📚 **Data Requests** and **Create New Project** – Access your submitted data requests or start a new project.
 * ✅ **My tasks** – View items assigned to you (data entry conflicts, issues, incomplete forms, etc.) 
 * 📈 **Study Progression** – A timeline of scans collected by each study site, or a timeline of participant recruitment per site. Zoom in on the chart to view detailed data points.
 
@@ -38,9 +38,9 @@ From the dashboard you can easily view:
 
 🎯 **Filter the Data** – Some dashboard sections provide filters to refine the information displayed:  
 
-* 📁 **Project filter** – select a specific project    
-* 📂 **Subproject filter** – narrow results to a subproject    
-* 📍 **Site filter** – view data for selected sites only     
+* 📁 **Project filter** – select a specific project.    
+* 📂 **Subproject filter** – narrow results to a subproject.    
+* 📍 **Site filter** – view data for selected sites only.     
 
 ### Navigation path 🧭
 
@@ -83,7 +83,7 @@ Many sections in ARCHIMEDES retrieve information from the database and display i
 ➡️  Use the Selection Filter section to narrow down the data displayed in the table.  
 ➡️  Enter values in one or more filter fields to refine results.  
 ➡️  As you type, the system automatically suggests matching data.  
-➡️  Click Clear Filters at any time to reset all filters.  
+➡️  Click _Clear Filters_ at any time to reset all filters.  
 
 ⚠️ : When selecting multiple filter values, the system uses AND logic, not OR.
 
@@ -92,7 +92,7 @@ This means results must match all selected values.
 
 ⚙️ **Advanced Filters**    
 Some tables include additional filtering options.  
-➡️ Click Show Advanced Filters: Additional filter fields will appear.
+➡️ Click _Show Advanced Filters_: Additional filter fields will appear.
 
 These allow you to further refine your search results.
 

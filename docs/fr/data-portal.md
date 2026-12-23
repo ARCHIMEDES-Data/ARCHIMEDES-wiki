@@ -1,118 +1,99 @@
-In this section, we’ll introduce the main features that help you navigate the platform quickly and easily.  
-  
-[ARCHIMEDES](https://www.archimedesdata.ca/) is organized into sections accessible from the top menu. Hovering over a menu item reveals its subsections, and you can return to the Dashboard at any time by clicking ARCHIMEDES home icon. If you ever feel unsure about a feature, you can click the question mark icon to access Help Text for guidance.
+Dans cette section, nous vous présenterons les principales fonctionnalités qui vous permettront de naviguer rapidement et facilement dans la plateforme.
 
-We’ll cover the Dashboard, Navigation Path, Help Text, and Data Tables.
+La plateforme [ARCHIMEDES](https://www.archimedesdata.ca/) est organisée en différentes sections accessibles à partir du menu situé en haut de l’écran. Passez votre curseur sur un élément du menu pour afficher ses sous-sections. Vous pouvez revenir au tableau de bord à tout moment en cliquant sur le logo ou l’icône d’accueil d’ARCHIMEDES. Si vous avez des questions sur une fonctionnalité, cliquez sur l’icône en forme de point d’interrogation pour accéder au texte d’aide.
 
-### Dashboard 📊
+Nous présenterons les éléments suivants : le tableau de bord, le fil d’Ariane, le texte d’aide et les tableaux de données.
+
+### Tableau de bord 📊
 
 ARCHIMEDES is divided into sections, which are organized in a menu along the top of your screen.
 The sub sections details will appear as you hover over any of these menu items. At any point, you
 can click on ARCHIMEDES or the home icon to go back to the Dashboard.
 
-💡 **Tip**: If you come across any page that does not display fully, navigate to your browser’s zoom function and zoom in or out. This may be the quick fix to any display issues.
+💡 **Astuce**: Si une page ne s’affiche pas correctement, utilisez la fonction de zoom de votre navigateur pour agrandir ou réduire l’affichage. Cela peut rapidement résoudre certains problèmes d’affichage.
 
-Your dashboard is the first thing you see whenever logging into ARCHIMEDES. What you see on that page will depend on your role and permissions.
+Le tableau de bord est la première page qui s’affiche lorsque vous vous connectez à ARCHIMEDES. Le contenu présenté varie selon votre rôle et vos autorisations d’accès.
 
 <kbd><img width="1000" height="475" alt="image" src="https://github.com/user-attachments/assets/5c102f0d-63da-4b13-ac18-d8add1dba89d" /></kbd>
 
-`SCREENSHOT TO BE UPDATED`
+À partir du tableau de bord, vous pouvez facilement consulter les éléments suivants :
 
-From the dashboard you can easily view:
+* 📁 **My Projects** – Les projet(s) auxquels vous êtes associé y sont répertoriés.
+* 📚 **Data Requests** et **Create New Project** – Consultez les demandes d’accès soumises ou créez un nouveau projet.
+* ✅ **My tasks** – Consultez les tâches qui vous sont assignées (conflits de saisie de données, problèmes, formulaires incomplets, etc.).
+* 📈 **Study Progression** – Consultez une chronologie des examens recueillis par site d’étude ou du recrutement des participants par site. Effectuez un zoom sur le graphique pour afficher les points de données en détail.
 
-* 📁 **My Projects** – the project(s) you are affiliated with will be listed there.
-* 📚 **Data Requests and Project creation** – Access your submitted data requests or start a new project.
-* ✅ **My tasks** – View items assigned to you (data entry conflicts, issues, incomplete forms, etc.) 
-* 📈 **Study Progression** – A timeline of scans collected by each study site, or a timeline of participant recruitment per site. Zoom in on the chart to view detailed data points.
+🎯 **Filtrer les données** – Certaines sections du tableau de bord proposent des filtres permettant d’affiner les informations affichées :
 
-`tbd`
-`🔎 Navigate the Graph`
-`Zoom and move within the graph by clicking and dragging with your mouse.`
-`Adjust the view until you see the time range or data you need.`
-`📊 Change the Graph View`
-`Use the Views drop-down menu to switch between:`
-`📈 View scans per site – see the number of scans collected at each site`
-`👥 View recruitment per site – monitor participant recruitment by site`
-`🏥 Show or Hide Sites`
-`Click on site names below the graph to toggle them on or off. This allows you to focus on specific sites.`
+* 📁 **Filtre par projet** – Sélectionnez un projet en particulier.    
+* 📂 **Filtre par sous-projet** – Affinez les résultats en fonction d’un sous-projet.  
+* 📍 **Filtre par site** – Affichez uniquement les données des sites sélectionnés.   
 
-🎯 **Filter the Data** – Some dashboard sections provide filters to refine the information displayed:  
+### Fil d’Ariane 🧭
 
-* 📁 **Project filter** – select a specific project    
-* 📂 **Subproject filter** – narrow results to a subproject    
-* 📍 **Site filter** – view data for selected sites only     
+Le site Web ARCHIMEDES affiche votre emplacement actuel sous la barre de menu à l’aide d’un fil d’Ariane. Celui-ci présente le chemin parcouru dans la plateforme, vous permettant de repérer où vous vous trouvez et de revenir rapidement aux sections précédentes.
 
-### Navigation path 🧭
+📍 Exemple de fil d’Ariane
 
-The ARCHIMEDES website shows your current location below the menu bar using a Navigation Path. This path displays the sequence of pages you’ve navigated, helping you see where you are and quickly return to previous section
+Accueil > Participant list > Participant #####/FDGP00000
 
-This path helps you understand where you are and quickly move to previous sections.
-
-📍 Example Navigation Path
-
-Home > Participant list > Participant #####/FDGP00000
-
-In this example, the path shows that you are viewing a specific participant profile data within the Participant section.
-
+Dans cet exemple, le fil d’Ariane indique que vous consultez le profil d’un participant précis dans la section Participants.
+  
 <kbd><img width="850" height="278" alt="image" src="https://github.com/user-attachments/assets/c38f9739-6af4-4e00-9f94-ad44c146ca09" /></kbd>
 
-### Help Text ❓
+### Aide ❓
 
-Every page in ARCHIMEDES includes a Help panel identified by a ❓ that explains the current section and how to use it.
+Chaque page d’ARCHIMEDES comporte un panneau d’aide, accessible à partir de l’icône ❓. Celui-ci présente la section dans laquelle vous vous trouvez et explique comment l’utiliser.
 
 <kbd><img width="303" height="360" alt="image" src="https://github.com/user-attachments/assets/53874135-853a-4636-809d-65d460385afa" /></kbd>
 
-❓ **Open the Help Panel**  
-➡️ Click the question mark icon (?) in the top-right corner of the page. The Help text panel will appear with instructions for that page.
+❓ **Ouvrir le panneau d’aide**  
+➡️ Cliquez sur l’icône ❓dans le coin supérieur droit de la page. Le panneau d’aide s’affichera et présentera les instructions propres à cette page.
 
-📖 **The Help panel provides**:  
-➡️ 🧩 Section overview – a brief explanation of the current section  
-➡️ 📝 Detailed instructions – guidance on how to use the page  
-➡️ 📋 Step-by-step actions – instructions for completing tasks
+📖 **Le panneau d’aide comprend:**  
+➡️ 🧩 Aperçu de la section – Une brève description de la section actuelle.
+➡️ 📝 Instructions détaillées – Des explications sur l’utilisation de la page.
+➡️ 📋 Étapes à suivre – Des instructions pour effectuer les différentes tâches
 
-❌ **Close the Help Panel**  
-➡️  Click Close to hide the Help panel when you are finished.
+❌ Fermer le panneau d’aide
+➡️ Cliquez sur Fermer pour masquer le panneau d’aide lorsque vous avez terminé.
 
-### Data Tables 📋
+### Tableaux de données 📋
 
-Many sections in ARCHIMEDES retrieve information from the database and display it in data tables. These tables include several tools that help you filter, organize, and export your data.
+Dans plusieurs sections d’ARCHIMEDES, les informations provenant de la base de données sont présentées sous forme de tableaux. Ces tableaux proposent différents outils permettant de filtrer, d’organiser et d’exporter vos données.
 
 <kbd> <img width="940" height="460" alt="image" src="https://github.com/user-attachments/assets/eec58f97-2687-42ab-9d4c-8458ea2c5cac" /></kbd>
 
-🔎 **Filter Your Data**  
-➡️  Use the Selection Filter section to narrow down the data displayed in the table.  
-➡️  Enter values in one or more filter fields to refine results.  
-➡️  As you type, the system automatically suggests matching data.  
-➡️  Click Clear Filters at any time to reset all filters.  
+🔎 **Filtrer les données**    
+➡️ Utilisez la section Filtres de sélection pour affiner les données affichées dans le tableau.  
+➡️ Saisissez des valeurs dans un ou plusieurs champs de filtre pour affiner les résultats.  
+➡️ À mesure que vous saisissez du texte, le système propose automatiquement des données correspondantes.  
+➡️ Cliquez sur _Clear Filters_ à tout moment pour réinitialiser tous les filtres.  
 
-⚠️ : When selecting multiple filter values, the system uses AND logic, not OR.
+⚠️ Important : Lorsque vous sélectionnez plusieurs valeurs de filtre, le système utilise la logique ET (AND) plutôt que la logique OU (OR).  
+  
+Exemple : PSCID : A ET B signifie que les résultats doivent correspondre à toutes les valeurs sélectionnées.  
+  
+⚙️ Filtres avancés    
+Certains tableaux proposent des options de filtrage supplémentaires.    
+➡️ Cliquez sur _Show Advanced Filters_ pour faire apparaître des champs de filtre supplémentaires.  
+  
+Ces options vous permettent d’affiner davantage vos résultats de recherche.  
 
-Example: PSCID: A AND B
-This means results must match all selected values.
-
-⚙️ **Advanced Filters**    
-Some tables include additional filtering options.  
-➡️ Click Show Advanced Filters: Additional filter fields will appear.
-
-These allow you to further refine your search results.
-
-↕️ **Sort Table Columns**
-You can easily sort the data displayed in the table.  
-➡️ Click any column header to sort by that column.  
-➡️ Click again to toggle between:  
-     - Ascending order  
-     - Descending order  
-
-📄 **Adjust the Number of Rows**  
-➡️ If the table contains many results, you can change how many rows appear per page.  
-➡️ Use the rows-per-page drop-down menu to increase or decrease the number of displayed rows.  
-
-⬇️ **Download Table Data**  
-Most tables include a _Download Table as CSV_ option.  
-➡️ Click this button to export the table data as a .csv file, which can be opened in spreadsheet software.
-
-
-
+↕️ Trier les colonnes du tableau  
+Vous pouvez facilement trier les données affichées dans le tableau.  
+➡️ Cliquez sur l’en-tête d’une colonne pour trier les données selon cette colonne.  
+➡️ Cliquez à nouveau pour alterner entre les ordres suivants :  
+     - Ordre croissant  
+     - Ordre décroissant    
+  
+📄 Modifier le nombre de lignes affichées  
+➡️ Si le tableau contient de nombreux résultats, vous pouvez modifier le nombre de lignes affichées par page.  
+➡️ Utilisez le menu déroulant du nombre de lignes par page pour augmenter ou diminuer le nombre de lignes affichées.  
+  
+⬇️ Télécharger les données du tableau  
+La plupart des tableaux proposent l’option Télécharger le tableau au format CSV.  
+➡️ Cliquez sur ce bouton pour exporter les données du tableau dans un fichier .csv, qui peut être ouvert dans un logiciel de tableur.  
 
 
 
